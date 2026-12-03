@@ -1,34 +1,20 @@
 ![Nacho Gómez · Systems engineer in Colombia](./assets/header.png)
 
-## About me
+## Technical skills
 
-I manage user accounts and troubleshoot incidents at Indra, including figuring out why someone can't access a system. Outside work, I build web apps. Lately I've been interested in what happens to a request after it leaves one system and has to reach another.
+**Frontend**  
+Build web interfaces with JavaScript, Angular, and React.  
+<img src="./assets/web.png" alt="JavaScript, React, Angular" height="40">
 
-## Project
+**Backend &amp; data**  
+Build REST APIs with Node.js and Express or PHP and Laravel, and work with PostgreSQL.  
+<img src="./assets/backend.png" alt="Node.js, Express, PHP, Laravel, PostgreSQL" height="40">
 
-**[E-Store](https://github.com/nach0gomez/e-store-react-postgresql)**  
-A React storefront with an Express API and a PostgreSQL database. The repo has separate frontend and backend folders if you want to look at either side.
+**IT operations**  
+Manage user accounts and troubleshoot access issues and application incidents.
 
-<img src="./assets/tech-stack.png" alt="JavaScript, React, Node.js, Express and PostgreSQL" width="275">
+## Areas of interest
 
-## On my workbench
-
-I'm planning a small Azure lab around an order API. I want to find out what happens if the same order is sent twice or if the service that processes it goes down.
-
-<details>
-<summary>See the planned flow and tests</summary>
-
-```mermaid
-flowchart LR
-  A["Order request"] --> B["Validate in Logic Apps"]
-  B --> C["Azure Service Bus"]
-  C --> D["Process order"]
-```
-
-- Invalid payload: reject it before it reaches the queue.
-- Duplicate order: check that only one record gets created.
-- Failed message: inspect what went wrong and try it again.
-
-</details>
+<img src="./assets/azure.png" alt="Microsoft Azure" width="28" align="left"> Azure integration and workflow automation
 
 <!-- Tech icon artwork: https://github.com/tandpfun/skill-icons -->
