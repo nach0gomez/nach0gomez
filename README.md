@@ -1,4 +1,4 @@
-![Nacho Gómez · Systems engineer in Colombia](./assets/header.png)
+![Nacho Gómez · Systems engineer in Colombia](./assets/terminal-header.svg)
 
 ## Technical skills
 
